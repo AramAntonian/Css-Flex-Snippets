@@ -4,8 +4,12 @@
   "description": "Ultra-fast CSS Flexbox shortcuts",
   "version": "0.1.0",
   "publisher": "arxolabs",
-  "icon": "assets/icon.png",
+  "icon": "assets/icon128.jpg",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AramAntonian/Css-Flex-Snippets"
+  },
   "engines": {
     "vscode": "^1.125.0"
   },
