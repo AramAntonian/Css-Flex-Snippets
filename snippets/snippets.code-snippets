@@ -1,0 +1,181 @@
+{
+  "Flexbox Row": {
+    "prefix": "fbr",
+    "body": [
+      ".${1:className} {",
+      "\tdisplay: flex;",
+      "\tflex-direction: row;",
+      "}"
+    ],
+    "description": "Flexbox: row direction"
+  },
+
+  "Flexbox Column": {
+    "prefix": "fbc",
+    "body": [
+      ".${1:className} {",
+      "\tdisplay: flex;",
+      "\tflex-direction: column;",
+      "}"
+    ],
+    "description": "Flexbox: column direction"
+  },
+
+  "Flexbox Row Centered": {
+    "prefix": "fbrc",
+    "body": [
+      ".${1:className} {",
+      "\tdisplay: flex;",
+      "\tflex-direction: row;",
+      "\tjustify-content: center;",
+      "\talign-items: center;",
+      "}"
+    ],
+    "description": "Flexbox: row, centered on both axes"
+  },
+
+  "Flexbox Column Centered": {
+    "prefix": "fbcc",
+    "body": [
+      ".${1:className} {",
+      "\tdisplay: flex;",
+      "\tflex-direction: column;",
+      "\tjustify-content: center;",
+      "\talign-items: center;",
+      "}"
+    ],
+    "description": "Flexbox: column, centered on both axes"
+  },
+
+  "Flexbox Row with Gap": {
+    "prefix": "fbrg",
+    "body": [
+      ".${1:className} {",
+      "\tdisplay: flex;",
+      "\tflex-direction: row;",
+      "\tgap: ${2:1rem};",
+      "}"
+    ],
+    "description": "Flexbox: row direction with gap"
+  },
+
+  "Flexbox Column with Gap": {
+    "prefix": "fbcg",
+    "body": [
+      ".${1:className} {",
+      "\tdisplay: flex;",
+      "\tflex-direction: column;",
+      "\tgap: ${2:1rem};",
+      "}"
+    ],
+    "description": "Flexbox: column direction with gap"
+  },
+
+  "Flexbox Row Wrap": {
+    "prefix": "fbrw",
+    "body": [
+      ".${1:className} {",
+      "\tdisplay: flex;",
+      "\tflex-direction: row;",
+      "\tflex-wrap: wrap;",
+      "\tgap: ${2:1rem};",
+      "}"
+    ],
+    "description": "Flexbox: row direction, wrapping, with gap"
+  },
+
+  "Flexbox Full Alignment": {
+    "prefix": "fbfull",
+    "body": [
+      ".${1:className} {",
+      "\tdisplay: flex;",
+      "\tflex-direction: ${2|row,column|};",
+      "\tjustify-content: ${3|flex-start,center,flex-end,space-between,space-around,space-evenly|};",
+      "\talign-items: ${4|stretch,flex-start,center,flex-end,baseline|};",
+      "\tgap: ${5:1rem};",
+      "}"
+    ],
+    "description": "Flexbox: fully configurable direction, justify, align, gap"
+  },
+
+  "Flex Child Grow/Shrink/Basis": {
+    "prefix": "fchild",
+    "body": [
+      ".${1:className} {",
+      "\tflex: ${2:1} ${3:1} ${4:auto};",
+      "}"
+    ],
+    "description": "Flex child: grow shrink basis shorthand"
+  },
+
+  "Flex Child Self Align": {
+    "prefix": "fself",
+    "body": [
+      ".${1:className} {",
+      "\talign-self: ${2|auto,flex-start,center,flex-end,stretch,baseline|};",
+      "}"
+    ],
+    "description": "Flex child: align-self override"
+  },
+
+  "Flexbox Space Between Row": {
+    "prefix": "fbsb",
+    "body": [
+      ".${1:className} {",
+      "\tdisplay: flex;",
+      "\tflex-direction: row;",
+      "\tjustify-content: space-between;",
+      "\talign-items: center;",
+      "}"
+    ],
+    "description": "Bonus: row with space-between and vertically centered items"
+  },
+
+  "Sticky Footer Flex Layout": {
+    "prefix": "fbsticky",
+    "body": [
+      ".${1:className} {",
+      "\tdisplay: flex;",
+      "\tflex-direction: column;",
+      "\tmin-height: 100vh;",
+      "",
+      "\t> ${2:main} {",
+      "\t\tflex: 1 0 auto;",
+      "\t}",
+      "",
+      "\t> ${3:footer} {",
+      "\t\tflex-shrink: 0;",
+      "\t}",
+      "}"
+    ],
+    "description": "Bonus: sticky footer layout using flex column + flex:1 main"
+  },
+
+  "Flexbox Navbar Layout": {
+    "prefix": "fbnav",
+    "body": [
+      ".${1:className} {",
+      "\tdisplay: flex;",
+      "\tflex-direction: row;",
+      "\tjustify-content: space-between;",
+      "\talign-items: center;",
+      "\tpadding: ${2:1rem} ${3:1.5rem};",
+      "\tgap: ${4:1rem};",
+      "}"
+    ],
+    "description": "Bonus: navbar-style row with space-between and padding"
+  },
+
+  "Flexbox Card Stack": {
+    "prefix": "fbstack",
+    "body": [
+      ".${1:className} {",
+      "\tdisplay: flex;",
+      "\tflex-direction: column;",
+      "\tgap: ${2:1rem};",
+      "\talign-items: ${3|stretch,flex-start,center,flex-end|};",
+      "}"
+    ],
+    "description": "Bonus: vertical stack of cards/items with configurable alignment"
+  }
+}

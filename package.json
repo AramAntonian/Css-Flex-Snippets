@@ -1,0 +1,23 @@
+{
+  "name": "css-flex-snippets",
+  "displayName": "css-flex-snippets",
+  "description": "Ultra-fast CSS Flexbox shortcuts",
+  "version": "0.1.0",
+  "publisher": "arxolabs",
+  "icon": "assets/icon.png",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.125.0"
+  },
+  "categories": [
+    "Snippets"
+  ],
+  "contributes": {
+    "snippets": [
+      {
+        "language": "css",
+        "path": "./snippets/snippets.code-snippets"
+      }
+    ]
+  }
+}
